@@ -1,0 +1,93 @@
+# =========================
+# 🔹 Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# 🔹 Virtual Environment
+# =========================
+venv/
+.env/
+.env.*
+
+# =========================
+# 🔹 Build / Distribuição
+# =========================
+build/
+dist/
+*.spec
+
+# =========================
+# 🔹 PyInstaller
+# =========================
+*.exe
+*.msi
+
+# =========================
+# 🔹 Logs
+# =========================
+*.log
+
+# =========================
+# 🔹 IDEs
+# =========================
+
+# VSCode
+.vscode/
+
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# =========================
+# 🔹 Sistema Operacional
+# =========================
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# macOS
+.DS_Store
+
+# =========================
+# 🔹 Arquivos temporários
+# =========================
+*.tmp
+*.bak
+*.swp
+
+# =========================
+# 🔹 Arquivos grandes / sensíveis
+# =========================
+
+# ISOs (IMPORTANTE)
+*.iso
+
+# arquivos de imagem grandes
+*.img
+
+# dumps / backups
+*.zip
+*.rar
+*.7z
+
+# =========================
+# 🔹 Banco de dados local
+# =========================
+*.sqlite3
+*.db
+
+# =========================
+# 🔹 Configs locais
+# =========================
+config.local.*
+settings.local.*
+
+# =========================
+# 🔹 Qt / PySide cache
+# =========================
+*.qrc
+*.pyc
